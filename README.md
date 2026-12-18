@@ -10,7 +10,7 @@
 
 - 🔭 I'm currently working on **Jobform Automator**
 
-- 🌱 I'm currently learning **System Design** and **System Architecture**
+- 🌱 I'm currently learning **System Design**
 
 - 👨‍💻 All of my projects are available at [Atom](https://sd-atom.vercel.app/)
 
@@ -18,7 +18,7 @@
 
 - 📫 How to reach me **sdroy001@gmail.com**
 
-- 📄 Know about my experiences at [Workfolio](https://sd-workfolio.vercel.app/)
+- 📄 Know about my experiences at [Atom](https://sd-atom.vercel.app/)
 
 - ⚡ Fun fact **I think I can code!**
 
