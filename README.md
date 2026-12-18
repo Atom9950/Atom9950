@@ -8,9 +8,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=atom9950&label=Profile%20views&color=0e75b6&style=flat" alt="atom9950" /> </p>
 
-- 🔭 I'm currently working on **Constructflow**
+- 🔭 I'm currently working on **Jobform Automator**
 
-- 🌱 I'm currently learning **AWS** and **React Native**
+- 🌱 I'm currently learning **System Design** and **System Architecture**
 
 - 👨‍💻 All of my projects are available at [Atom](https://sd-atom.vercel.app/)
 
